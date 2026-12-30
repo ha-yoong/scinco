@@ -1,0 +1,30 @@
+@import "vars";
+body {
+  font-family: "Pretendard", sans-serif;
+}
+.eng {
+  font-family: "Asap Condensed", sans-serif;
+}
+
+.top-banner {
+  background-image: url(../images/main/top-banner-history.jpg);
+  object-fit: cover;
+  padding: 85px 0;
+  margin-top: 100px;
+  .banner-txt {
+    display: flex;
+    padding: 0 300px;
+    flex-direction: column;
+    h2 {
+      color: #271b30;
+      font-weight: 800;
+      font-size: 40px;
+      padding: 15px 0;
+    }
+    p {
+      color: #fff;
+      font-size: 20px;
+      font-weight: 400;
+    }
+  }
+}
