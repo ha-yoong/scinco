@@ -28,3 +28,65 @@ body {
     }
   }
 }
+.history {
+  .history-title {
+    font-size: 30px;
+    color: $dark-gray;
+    padding: 50px 0 0 100px;
+    font-weight: 600;
+  }
+  .title-line {
+    border-bottom: 1px solid $dark-gray;
+    width: 90%;
+    margin: 20px auto;
+  }
+  .decade {
+    padding: 70px 0 50px 100px;
+    font-size: 28px;
+    font-weight: 500;
+  }
+
+  .history-item {
+    position: relative;
+
+    &.is-first::before {
+      content: "";
+      position: absolute;
+      top: 22px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background-color: #271b30;
+      box-shadow: 0 0 0 5px rgba(75, 30, 107, 0.15);
+      z-index: 2;
+    }
+    &:not(.is-first)::after {
+      content: "";
+      position: absolute;
+      top: 28px; // 글씨 첫 줄 높이에 맞춰 조절
+      left: 50%; // 세로선 위치와 동일하게
+      transform: translateX(-50%);
+      width: 16px; // 가로 라인 길이
+      height: 1px; // 두께
+      background-color: #333;
+    }
+  }
+}
+.timeline {
+  position: relative;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0; // 목록 전체 높이만큼 길게 이어짐
+    left: 50%; // 첫 번째 동그라미와 같은 기준선
+    transform: translateX(-50%);
+    transform: translateY(25px);
+    width: 1.5px;
+    background-color: #333;
+    z-index: 1;
+  }
+}
